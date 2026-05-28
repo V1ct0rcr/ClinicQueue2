@@ -1,3 +1,6 @@
 <Solution>
   <Project Path="eUseControl.Api/eUseControl.Api.csproj" />
+  <Project Path="eUseControl.BusinessLayer/eUseControl.BusinessLayer.csproj" Id="0b255e7d-ed62-4718-a496-de20b9f73177" />
+  <Project Path="eUseControl.DataAccess/eUseControl.DataAccess.csproj" Id="938e4a28-6773-456e-b714-25bb86f65147" />
+  <Project Path="eUseControl.Domain/eUseControl.Domain.csproj" Id="cb294e35-b8a5-4f8b-9cf1-66f69e0ab85e" />
 </Solution>
